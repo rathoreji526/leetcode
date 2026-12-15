@@ -94,6 +94,7 @@ For daily leetcode DSA practice.
 | [0110-balanced-binary-tree](https://github.com/rathoreji526/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/rathoreji526/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rathoreji526/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/rathoreji526/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/rathoreji526/leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Search Tree
 |  |
@@ -150,6 +151,7 @@ For daily leetcode DSA practice.
 | [1386-cinema-seat-allocation](https://github.com/rathoreji526/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1748-sum-of-unique-elements](https://github.com/rathoreji526/leetcode/tree/master/1748-sum-of-unique-elements) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rathoreji526/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1992-find-all-groups-of-farmland](https://github.com/rathoreji526/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rathoreji526/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rathoreji526/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2295-replace-elements-in-an-array](https://github.com/rathoreji526/leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -171,6 +173,7 @@ For daily leetcode DSA practice.
 | [0279-perfect-squares](https://github.com/rathoreji526/leetcode/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/rathoreji526/leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rathoreji526/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/rathoreji526/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/rathoreji526/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Knapsack Problem
 |  |
@@ -276,6 +279,7 @@ For daily leetcode DSA practice.
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/rathoreji526/leetcode/tree/master/0835-image-overlap) |
+| [1992-find-all-groups-of-farmland](https://github.com/rathoreji526/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/rathoreji526/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Geometry
 |  |
